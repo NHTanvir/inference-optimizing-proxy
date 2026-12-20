@@ -1,0 +1,30 @@
+{"id": "mul0", "question": "What is 42 * 87? End with 'Answer: <number>'.", "answer": "3654", "grader": "numeric"}
+{"id": "mul1", "question": "What is 81 * 28? End with 'Answer: <number>'.", "answer": "2268", "grader": "numeric"}
+{"id": "mul2", "question": "What is 59 * 89? End with 'Answer: <number>'.", "answer": "5251", "grader": "numeric"}
+{"id": "mul3", "question": "What is 72 * 92? End with 'Answer: <number>'.", "answer": "6624", "grader": "numeric"}
+{"id": "mul4", "question": "What is 86 * 20? End with 'Answer: <number>'.", "answer": "1720", "grader": "numeric"}
+{"id": "mul5", "question": "What is 89 * 13? End with 'Answer: <number>'.", "answer": "1157", "grader": "numeric"}
+{"id": "mul6", "question": "What is 72 * 45? End with 'Answer: <number>'.", "answer": "3240", "grader": "numeric"}
+{"id": "mul7", "question": "What is 82 * 41? End with 'Answer: <number>'.", "answer": "3362", "grader": "numeric"}
+{"id": "mul8", "question": "What is 36 * 72? End with 'Answer: <number>'.", "answer": "2592", "grader": "numeric"}
+{"id": "mul9", "question": "What is 81 * 82? End with 'Answer: <number>'.", "answer": "6642", "grader": "numeric"}
+{"id": "mul10", "question": "What is 72 * 62? End with 'Answer: <number>'.", "answer": "4464", "grader": "numeric"}
+{"id": "mul11", "question": "What is 93 * 31? End with 'Answer: <number>'.", "answer": "2883", "grader": "numeric"}
+{"id": "mix0", "question": "Compute (24 + 50) * 4. End with 'Answer: <number>'.", "answer": "296", "grader": "numeric"}
+{"id": "mix1", "question": "Compute (43 + 34) * 2. End with 'Answer: <number>'.", "answer": "154", "grader": "numeric"}
+{"id": "mix2", "question": "Compute (52 + 59) * 3. End with 'Answer: <number>'.", "answer": "333", "grader": "numeric"}
+{"id": "mix3", "question": "Compute (20 + 58) * 2. End with 'Answer: <number>'.", "answer": "156", "grader": "numeric"}
+{"id": "mix4", "question": "Compute (29 + 59) * 2. End with 'Answer: <number>'.", "answer": "176", "grader": "numeric"}
+{"id": "mix5", "question": "Compute (27 + 40) * 8. End with 'Answer: <number>'.", "answer": "536", "grader": "numeric"}
+{"id": "logic0", "question": "A bat and a ball cost 1.10 in total. The bat costs 1.00 more than the ball. How many cents does the ball cost? End with 'Answer: <number>'.", "answer": "5", "grader": "numeric"}
+{"id": "logic1", "question": "If all bloops are razzies and all razzies are lazzies, are all bloops lazzies? End with 'Answer: yes' or 'Answer: no'.", "answer": "yes", "grader": "exact"}
+{"id": "logic2", "question": "How many days are there in a leap year? End with 'Answer: <number>'.", "answer": "366", "grader": "numeric"}
+{"id": "logic3", "question": "What is the next number: 2, 4, 8, 16, ? End with 'Answer: <number>'.", "answer": "32", "grader": "numeric"}
+{"id": "logic4", "question": "A train leaves at 3:15 pm and the trip takes 2 hours 50 minutes. At what time does it arrive? End with 'Answer: <h:mm>' using 24-hour time.", "answer": "18:05", "grader": "exact"}
+{"id": "logic5", "question": "Tom is taller than Sam. Sam is taller than Ria. Who is the shortest? End with 'Answer: <name>'.", "answer": "ria", "grader": "exact"}
+{"id": "logic6", "question": "How many letters are in the word 'strawberry'? End with 'Answer: <number>'.", "answer": "10", "grader": "numeric"}
+{"id": "logic7", "question": "What is 15 percent of 240? End with 'Answer: <number>'.", "answer": "36", "grader": "numeric"}
+{"id": "logic8", "question": "If 5 machines make 5 widgets in 5 minutes, how many minutes do 100 machines need to make 100 widgets? End with 'Answer: <number>'.", "answer": "5", "grader": "numeric"}
+{"id": "logic9", "question": "What is the sum of the first 10 positive integers? End with 'Answer: <number>'.", "answer": "55", "grader": "numeric"}
+{"id": "logic10", "question": "Which is larger: 9.11 or 9.9? End with 'Answer: <number>'.", "answer": "9.9", "grader": "numeric"}
+{"id": "logic11", "question": "How many sides does a hexagon have? End with 'Answer: <number>'.", "answer": "6", "grader": "numeric"}
